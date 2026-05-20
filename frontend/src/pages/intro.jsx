@@ -1,6 +1,6 @@
 import React from 'react';
 
-const iconClasses = 'inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-white transition hover:border-tertiary hover:text-tertiary';
+const iconClasses = 'social-icon inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-white transition hover:border-tertiary hover:text-tertiary';
 
 export default function Intro() {
   return (
@@ -14,18 +14,15 @@ export default function Intro() {
           />
         </div>
 
-        <p className='text-xs sm:text-sm uppercase tracking-[0.4em] text-tertiary'>Available for new opportunities</p>
         <h1 className='mt-4 text-4xl font-semibold tracking-tight text-transparent sm:text-5xl md:text-6xl lg:text-7xl bg-clip-text bg-linear-to-r from-sky-400 to-violet-500'>Hey, I&apos;m Peter Oyishoma</h1>
-        <p className='mx-auto mt-5 max-w-3xl text-sm leading-7 text-slate-300 sm:text-base sm:leading-8'>
-          Full-stack developer & cybersecurity expert passionate about building secure, scalable applications and protecting digital infrastructure.
+        <p className='intro-description mx-auto mt-5 max-w-3xl text-sm leading-7 text-slate-300 sm:text-base sm:leading-8'>
+          Full-stack developer & cybersecurity expert passionate about building secure, scalable applications and protecting digital infrastructure. 
+          Building secure, scalable platforms for ambitious teams that need performance, reliability, and trust.
         </p>
+        
+        <p className='text-xs sm:text-sm uppercase tracking-[0.4em] text-tertiary'>Available for new opportunities</p>
 
-        <div className='mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row'>
-          <a href='#contact' className='rounded-full bg-tertiary px-7 py-3 text-sm font-medium text-white transition hover:bg-tertiary/90'>Contact me</a>
-          <a href='#projects' className='rounded-full border border-white/10 px-7 py-3 text-sm text-white transition hover:border-tertiary hover:text-tertiary'>View work</a>
-        </div>
-
-        <div className='mt-8 flex flex-wrap items-center justify-center gap-3'>
+        <div className='mt-5 flex flex-wrap items-center justify-center gap-3'>
           <a href='https://github.com' target='_blank' rel='noreferrer' className={iconClasses}>
             <svg viewBox='0 0 24 24' fill='currentColor' className='h-5 w-5'>
               <path d='M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.387.6.113.82-.26.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.088-.744.083-.729.083-.729 1.205.085 1.84 1.237 1.84 1.237 1.07 1.834 2.807 1.304 3.492.997.108-.775.42-1.305.762-1.604-2.665-.3-5.466-1.333-5.466-5.93 0-1.31.47-2.38 1.236-3.22-.124-.303-.535-1.523.117-3.176 0 0 1.008-.323 3.3 1.23.957-.266 1.98-.399 3-.404 1.02.005 2.043.138 3 .404 2.29-1.553 3.296-1.23 3.296-1.23.653 1.653.242 2.873.119 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.803 5.625-5.475 5.92.431.37.815 1.1.815 2.22 0 1.604-.015 2.896-.015 3.29 0 .32.218.694.825.576C20.565 21.795 24 17.297 24 12c0-6.63-5.37-12-12-12z' />

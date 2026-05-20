@@ -13,32 +13,32 @@ function About() {
 
   const featureCards = [
     {
-      title: 'Full-Stack Development',
-      description: 'Building modern web applications with responsive interfaces, fast APIs, and clean architecture.',
+      title: 'Product-led engineering',
+      description: 'Build modern web applications with scalable architecture, fast APIs, and polished user experiences.',
     },
     {
-      title: 'Cybersecurity',
-      description: 'Securing systems with careful design, best practices, and ongoing threat awareness.',
+      title: 'Security-first systems',
+      description: 'Design secure workflows, reduce risk, and keep infrastructure protected across every release.',
     },
     {
-      title: 'Performance Focused',
-      description: 'Optimizing user experience with fast load times, efficient code, and scalable systems.',
+      title: 'Reliable performance',
+      description: 'Deliver fast, stable applications optimized for traffic spikes, low latency, and strong availability.',
     },
   ];
 
   return (
-    <section id='about' className='min-h-[calc(100vh-72px)] flex items-center justify-center py-6 sm:py-8'>
-      <div className='w-full max-w-6xl space-y-8'>
+    <section id='about' className='min-h-[calc(100vh-72px)] flex items-center justify-center mt-10 py-6 sm:py-8'>
+      <div className='mx-auto w-full max-w-7xl py-10 px-4'>
         <SectionTitle title='About Me' />
 
         <div className='mx-auto max-w-4xl space-y-6'>
           <div className='rounded-4xl border border-white/10 bg-[#0f1b33]/80 p-6 sm:p-8 shadow-[0_32px_120px_rgba(10,25,47,0.18)]'>
-            <h3 className='text-3xl font-semibold text-white'>I&apos;m a passionate technologist.</h3>
+            <h3 className='text-3xl font-semibold text-white'>Engineering secure digital products.</h3>
             <p className='mt-5 text-slate-300 leading-7 sm:leading-8'>
-              I bring a unique blend of full-stack development and cybersecurity expertise to every project. I build secure, scalable applications while maintaining strong UI and performance standards.
+              I partner with growth-stage teams to build resilient software that performs under heavy load and resists modern threats.
             </p>
             <p className='mt-5 text-slate-300 leading-7 sm:leading-8'>
-              My work focuses on clean architecture, maintainable code, and robust security practices. I enjoy solving complex problems and delivering polished digital products.
+              From secure architecture to polished interfaces, I focus on delivering products that users trust, teams can scale, and stakeholders can rely on.
             </p>
           </div>
 

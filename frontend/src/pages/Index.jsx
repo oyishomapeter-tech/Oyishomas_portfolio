@@ -9,9 +9,11 @@ import Contact from './Contact';
 import Footer from './Footer';
 
 export default function Home() {
+  const [isLightMode, setIsLightMode] = React.useState(false);
+
   return (
-    <div className='bg-primary text-white min-h-screen'>
-      <Header />
+    <div className={`${isLightMode ? 'bg-slate-100 text-slate-950' : 'bg-primary text-white'} min-h-screen ${isLightMode ? 'light' : ''}`}>
+      <Header isLightMode={isLightMode} onToggleTheme={() => setIsLightMode((prev) => !prev)} />
       <main className='mx-auto w-full max-w-full px-4 sm:px-6 lg:px-8'>
         <div className='mx-auto max-w-7xl'>
           <Intro />

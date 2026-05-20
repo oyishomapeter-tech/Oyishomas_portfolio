@@ -5,3 +5,61 @@
   --color-secondary: #f97316;
   --color-tertiary: #54d6bb;
 }
+
+.light {
+  --color-primary: #f8fafc;
+  --color-secondary: #f97316;
+  --color-tertiary: #0ea5e9;
+}
+
+.light .section-title-text {
+  color: #0f172a;
+}
+
+.light .section-title-line {
+  background-color: #0ea5e9;
+}
+
+.light .intro-description {
+  color: #475569;
+}
+
+.light .contact-heading {
+  color: #0f172a;
+}
+
+.light .contact-heading span {
+  color: #0ea5e9;
+}
+
+.light .contact-description {
+  color: #475569;
+}
+
+.light .contact-button {
+  background-image: linear-gradient(to right, #38bdf8, #0ea5e9, #8b5cf6);
+  color: #0f172a;
+}
+
+.light .view-work-button {
+  background-color: rgba(148,163,184,0.15);
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.light .social-icon {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.light .skill-pill {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.light .footer-content {
+  border-color: #cbd5e1;
+  color: #475569;
+}

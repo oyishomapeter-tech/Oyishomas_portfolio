@@ -5,11 +5,10 @@ function Contact() {
   return (
     <section id='contact' className='py-20'>
       <div className='text-center'>
-        <p className='text-tertiary text-sm uppercase tracking-[0.35em]'>Contact Me</p>
-        <h2 className='mt-4 text-4xl font-semibold text-white sm:text-5xl'>
-          <span className='text-cyan-400'>&gt;_</span> Contact Me
+        <h2 className='contact-heading mt-4 text-4xl font-semibold text-white sm:text-5xl'>
+          <span className='text-cyan-400'>&gt;_</span> Start a secure product conversation
         </h2>
-        <p className='mx-auto mt-4 max-w-2xl text-slate-300'>Ready to collaborate? Drop me a message and let's build something amazing together.</p>
+        <p className='contact-description mx-auto mt-4 max-w-2xl text-slate-300'>If you are building a growth-stage platform, let&apos;s discuss secure architecture, product resilience, and launch-ready engineering.</p>
       </div>
 
       <div className='mx-auto mt-14 max-w-4xl rounded-4xl border border-white/10 bg-[#0f1b33]/80 p-8 shadow-[0_24px_80px_rgba(10,25,47,0.18)]'>
@@ -51,8 +50,8 @@ function Contact() {
           </div>
 
           <div className='rounded-3xl border border-white/10 bg-[#0b172b]/80 p-5'>
-            <button className='flex w-full items-center justify-between rounded-3xl bg-gradient-to-r from-cyan-500 via-sky-500 to-violet-500 px-6 py-4 text-sm font-semibold text-slate-950 transition hover:opacity-95'>
-              <span>._ ./send_message.sh</span>
+            <button className='contact-button flex w-full items-center justify-between rounded-3xl bg-linear-to-r from-cyan-500 via-sky-500 to-violet-500 px-6 py-4 text-sm font-semibold text-slate-950 transition hover:opacity-95'>
+              <span>._ ./send_secure_inquiry.sh</span>
               <span>✈️</span>
             </button>
           </div>

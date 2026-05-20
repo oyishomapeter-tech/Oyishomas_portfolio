@@ -7,7 +7,7 @@ export const experiences = [
     description: 'Leading the development of a secure cloud platform with high-availability microservices and performance optimizations.',
     points: [
       'Architected and deployed microservices handling 1M+ daily requests.',
-      'Reduced security vulnerabilities by 85% through audits and remediation.',
+      'Reduced security vulnerabilities by 85% through automated audits and remediation.',
       'Mentored developers on secure coding and DevSecOps best practices.',
     ],
   },
@@ -18,7 +18,7 @@ export const experiences = [
     period: 'Mar 2020 - Dec 2021',
     description: 'Directed delivery of renewable energy monitoring software with cross-functional engineering teams.',
     points: [
-      'Delivered multi-tenant dashboards for 30+ enterprise clients.',
+      'Delivered multi-tenant dashboards for 30+ enterprise clients with real-time energy reporting.',
       'Improved release cadence through automation and CI/CD workflows.',
       'Collaborated closely with stakeholders to align product goals.',
     ],
