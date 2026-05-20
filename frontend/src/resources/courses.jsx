@@ -1,0 +1,38 @@
+export const courses = [
+  {
+    id: 1,
+    title: 'AWS Certified Solutions Architect - Professional',
+    issuer: 'Amazon Web Services',
+    obtained: '2023',
+    category: 'Cloud',
+    link: 'https://www.amazon.com',
+    verified: true,
+  },
+  {
+    id: 2,
+    title: 'Certified Ethical Hacker (CEH)',
+    issuer: 'EC-Council',
+    obtained: '2022',
+    category: 'Security',
+    link: 'https://www.eccouncil.org',
+    verified: true,
+  },
+  {
+    id: 3,
+    title: 'CompTIA Security+',
+    issuer: 'CompTIA',
+    obtained: '2021',
+    category: 'Security',
+    link: 'https://www.comptia.org',
+    verified: true,
+  },
+  {
+    id: 4,
+    title: 'Offensive Security Certified Professional (OSCP)',
+    issuer: 'Offensive Security',
+    obtained: '2022',
+    category: 'Penetration Testing',
+    link: 'https://www.offensive-security.com',
+    verified: true,
+  },
+];
